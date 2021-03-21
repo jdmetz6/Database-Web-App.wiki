@@ -1,1 +1,1 @@
-Welcome to the Database-Web-App wiki!
+![](https://wireframepro.mockflow.com/editor.jsp?editor=off&publicid=M99e316e243fc99e6a0169450e6ed7c391616320924709&projectid=M31ab95931ce20a31b47168ac5d9154bf1611975574600&perm=Owner#/page/1bbc7c51e91e4bef9d398bfd67cc2877)Welcome to the Database-Web-App wiki!
