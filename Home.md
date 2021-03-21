@@ -1,3 +1,4 @@
+![](https://user-images.githubusercontent.com/48729983/111902157-8bb71800-8a6e-11eb-970c-a7fbfe15ebc3.png)
 Note: This is the main page after the login page.
 
 1: Buttons to navigate to other pages. (Each page has a default SQL query)
