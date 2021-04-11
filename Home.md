@@ -3,15 +3,15 @@
 Note: This is the main page after the login page.
 
 
-1. Buttons to navigate to other pages. (Each page has a default SQL query)
+1. Buttons to navigate to other pages. (Each page has a default SQL query).
 
 2. Add a new employee.
 
-3. Delete employees
+3. Delete employees.
 
 4. Shows the current logged-in username.
 
-5. Help Link to git hub
+5. Help Link to git hub.
 
 6. Logout button that kills the session, sets "validation = FALSE," and sends the user back to the login page.
 
