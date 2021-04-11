@@ -1,4 +1,4 @@
-
+https://github.com/jdmetz6/Database-Web-App/blob/main/Screen%20Shot%202021-04-11%20at%2019.42.49.png?raw=true
 Note: This is the main page after the login page.
 
 1: Buttons to navigate to other pages. (Each page has a default SQL query)
