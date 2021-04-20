@@ -15,7 +15,7 @@ Note: This is the main page after the login page.
 
 6. Logout button that kills the session, sets "validation = FALSE," and sends the user back to the login page.
 
-7. list all patients assigned to each doctor.
+7. List all patients assigned to each doctor.
  
 
 
